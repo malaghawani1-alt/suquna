@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundColor">
+
+    <!-- صورة المنتج الكبيرة في الأعلى -->
+    <ImageView
+        android:id="@+id/imageViewDetail"
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:scaleType="centerCrop" />
+
+    <!-- زر الرجوع فوق الصورة -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="-260dp"
+        android:layout_weight="0">
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="← رجوع"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#88000000"
+            android:layout_margin="12dp" />
+    </RelativeLayout>
+
+    <!-- تفاصيل المنتج -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- اسم المنتج -->
+        <TextView
+            android:id="@+id/textViewNameDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اسم المنتج"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary" />
+
+        <!-- خط ذهبي تحت الاسم -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="3dp"
+            android:background="@color/colorAccent"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- سعر المنتج -->
+        <TextView
+            android:id="@+id/textViewPriceDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="السعر"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/priceColor"
+            android:layout_marginBottom="16dp" />
+
+        <!-- عنوان الوصف -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 تفاصيل المنتج"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/textSecondary"
+            android:layout_marginBottom="6dp" />
+
+        <!-- وصف المنتج -->
+        <TextView
+            android:id="@+id/textViewDescDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="وصف المنتج"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"
+            android:textColor="@color/textPrimary" />
+
+        <!-- Spacer لدفع الزر للأسفل -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- زر إضافة للسلة -->
+        <Button
+            android:id="@+id/buttonAddToCart"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🛒  إضافة للسلة"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/buttonGreen"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</LinearLayout>

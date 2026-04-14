@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- ألوان التطبيق الرئيسية -->
+    <color name="colorPrimary">#6D4C41</color>
+    <color name="colorPrimaryDark">#4E342E</color>
+    <color name="colorAccent">#D4870A</color>
+    <color name="backgroundColor">#FFF8F0</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="priceColor">#C0392B</color>
+    <color name="textPrimary">#3E2723</color>
+    <color name="textSecondary">#795548</color>
+    <color name="buttonGreen">#2E7D32</color>
+</resources>

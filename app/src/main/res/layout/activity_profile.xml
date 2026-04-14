@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundColor">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimary"
+        android:paddingTop="40dp"
+        android:paddingBottom="24dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="👤"
+            android:textSize="70dp"
+            android:gravity="center"
+            android:background="@drawable/card_background"
+            android:elevation="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="الملف الشخصي"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الاسم الكامل" android:textSize="14sp" android:textColor="@color/textSecondary" android:layout_marginBottom="4dp" />
+            <EditText android:id="@+id/editProfileName" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="رقم الهاتف" android:textSize="14sp" android:textColor="@color/textSecondary" android:layout_marginBottom="4dp" />
+            <EditText android:id="@+id/editProfilePhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="16dp" android:inputType="phone" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="العنوان" android:textSize="14sp" android:textColor="@color/textSecondary" android:layout_marginBottom="4dp" />
+            <EditText android:id="@+id/editProfileAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="16dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="البريد الإلكتروني" android:textSize="14sp" android:textColor="@color/textSecondary" android:layout_marginBottom="4dp" />
+            <EditText android:id="@+id/editProfileEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="24dp" android:inputType="textEmailAddress" />
+
+            <Button
+                android:id="@+id/buttonSaveProfile"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="💾 حفظ التعديلات"
+                android:textSize="16sp"
+                android:backgroundTint="@color/colorPrimary"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ℹ️ عن التطبيق"
+                android:backgroundTint="#7D6B5D"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp"
+                android:onClick="goToAbout" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Nav -->
+    <include layout="@layout/bottom_nav" />
+
+</LinearLayout>
